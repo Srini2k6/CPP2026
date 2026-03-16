@@ -1,0 +1,131 @@
+# 20 Most Asked C++ Data Structure Coding Questions
+
+## Linked List Questions
+
+### 1. Reverse a Linked List
+- **Description**: Implement a function to reverse a singly linked list.
+- **Signature**: `Node* reverse(Node* head);`
+- **Concepts tested**:
+    - Pointer manipulation
+    - Linked list traversal
+    - Iterative vs recursive solution
+
+### 2. Detect Loop in Linked List
+- **Description**: Detect if a linked list has a cycle.
+- **Hint**: Use Floyd’s Cycle Detection Algorithm (Tortoise & Hare).
+- **Signature**: `bool hasCycle(Node* head);`
+
+### 3. Find Middle Element of Linked List
+- **Description**: Find the middle node in a linked list in one pass.
+- **Hint**: slow and fast pointers
+
+### 4. Remove Nth Node From End
+- **Description**: Delete the Nth node from the end of the linked list.
+- **Signature**: `Node* removeNthFromEnd(Node* head, int n);`
+
+### 5. Implement Stack Using Linked List
+- **Description**: Implement a stack using a linked list.
+- **Methods to implement**:
+    - `push()`
+    - `pop()`
+    - `peek()`
+    - `isEmpty()`
+
+### 6. Implement Queue Using Two Stacks
+- **Description**: Implement a queue using two stacks.
+- **Methods to implement**:
+    - `enqueue()`
+    - `dequeue()`
+- **Note**: Important interview question.
+
+### 7. Check Balanced Parentheses
+- **Description**: Check for balanced parentheses in an expression.
+- **Example**:
+    - Input: `{[(])}`
+    - Output: `false`
+- **Hint**: Use a stack.
+
+### 8. LRU Cache Implementation
+- **Description**: Design and implement a Least Recently Used (LRU) cache.
+- **Methods to implement**:
+    - `get(key)`
+    - `put(key, value)`
+- **Hint**: Use `unordered_map` + doubly linked list.
+- **Note**: Very common system design + DS interview problem.
+
+### 9. Find First Non-Repeating Character
+- **Description**: Find the first non-repeating character in a string.
+- **Example**:
+    - Input: `"aabbcddee"`
+    - Output: `c`
+- **Hint**: Use `unordered_map` + queue.
+
+### 10. Merge Two Sorted Linked Lists
+- **Description**: Merge two sorted linked lists into a single sorted linked list.
+- **Example**:
+    - List 1: `1->3->5`
+    - List 2: `2->4->6`
+    - Output: `1->2->3->4->5->6`
+
+## Binary Tree Questions
+
+### 11. Inorder Traversal (Iterative)
+- **Description**: Perform an inorder traversal of a binary tree without recursion.
+- **Hint**: Use a stack.
+- **Signature**: `vector<int> inorder(TreeNode* root);`
+
+### 12. Level Order Traversal
+- **Description**: Perform a level order traversal of a binary tree.
+- **Hint**: Use a queue (BFS).
+- **Signature**: `vector<vector<int>> levelOrder(TreeNode* root);`
+
+### 13. Find Height of Binary Tree
+- **Description**: Find the height of a binary tree.
+- **Signature**: `int height(TreeNode* root);`
+
+### 14. Check if Binary Tree is Balanced
+- **Description**: Check if a binary tree is balanced.
+- **Condition**: A tree is balanced if `|height(left) - height(right)| <= 1` for all nodes.
+
+### 15. Lowest Common Ancestor (LCA)
+- **Description**: Find the Lowest Common Ancestor (LCA) of two nodes in a binary tree.
+- **Signature**: `TreeNode* LCA(TreeNode* root, int a, int b);`
+
+## Hashing / Array Questions
+
+### 16. Two Sum
+- **Description**: Find two numbers in an array that add up to a specific target.
+- **Example**:
+    - Input: `[2, 7, 11, 15]`, `target = 9`
+    - Output: `[2, 7]`
+- **Hint**: Use `unordered_map`.
+
+### 17. Longest Substring Without Repeating Characters
+- **Description**: Find the length of the longest substring without repeating characters.
+- **Example**:
+    - Input: `"abcabcbb"`
+    - Output: `3`
+- **Concept**: Sliding Window + Hash map.
+
+### 18. Rotate Array by K Steps
+- **Description**: Rotate an array to the right by `k` steps.
+- **Example**:
+    - Input: `[1, 2, 3, 4, 5, 6, 7]`, `k = 3`
+    - Output: `[5, 6, 7, 1, 2, 3, 4]`
+
+## Advanced DS Questions
+
+### 19. Implement Min Stack
+- **Description**: Design a stack that supports `push`, `pop`, `top`, and `getMin` in O(1) time.
+- **Methods to implement**:
+    - `push()`
+    - `pop()`
+    - `top()`
+    - `getMin()`
+
+### 20. Find Kth Largest Element
+- **Description**: Find the kth largest element in an unsorted array.
+- **Example**:
+    - Input: `[3, 2, 1, 5, 6, 4]`, `k = 2`
+    - Output: `5`
+- **Hint**: Use `priority_queue` (min heap).
